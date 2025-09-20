@@ -1,0 +1,13 @@
+{
+    "watch": [
+        "server"
+    ],
+    "ext": "js,mjs,cjs,json",
+    "ignore": [
+        "dist/**",
+        "node_modules/**",
+        "src/**",
+        "vite.config.js",
+        "index.html"
+    ]
+}
